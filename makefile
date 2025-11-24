@@ -16,9 +16,9 @@ KERNEL_BIN = $(BUILD)/kernel.bin
 OS_IMAGE = $(BUILD)/os.img
 
 CFLAGS = -std=c99 -ffreestanding -O2 -m32 \
-         -Wall -Wextra -Wno-builtin-declaration-mismatch \
+         -Wall -Wextra \
          -fno-pic -fno-pie -mno-red-zone -fno-stack-protector \
-         -nostdlib -nostdinc
+         -nostdlib
 ASFLAGS = -f elf32
 LDFLAGS = -m elf_i386 -Ttext 0x10000 --oformat binary
 
