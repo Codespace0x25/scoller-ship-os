@@ -1,0 +1,6 @@
+# This file was generated from .regignore at 2025-11-24 23:31:53 UTC
+# Any changes must be made from the .regignore file otherwise they will not persist
+
+# Static patterns:
+*.log
+*~
